@@ -1,0 +1,18 @@
+[submodule "assign1"]
+	path = assign1
+	url = https://github.com/talhaibnobayedallah-tech/assign1.git
+[submodule "assign2"]
+	path = assign2
+	url = https://github.com/talhaibnobayedallah-tech/assign2.git
+[submodule "assign3"]
+	path = assign3
+	url = https://github.com/talhaibnobayedallah-tech/assign3.git
+[submodule "assign4"]
+	path = assign4
+	url = https://github.com/talhaibnobayedallah-tech/assign4.git
+[submodule "assign5"]
+	path = assign5
+	url = https://github.com/talhaibnobayedallah-tech/assign5.git
+[submodule "project"]
+	path = project
+	url = https://github.com/talhaibnobayedallah-tech/project.git
